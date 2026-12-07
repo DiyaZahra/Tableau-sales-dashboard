@@ -4,9 +4,9 @@ An interactive Tableau dashboard that compares current year (CY) with previous y
 
 **[View the Live Dashboard on Tableau Public, Click here](https://public.tableau.com/app/profile/diya.zahra1071/viz/Book1_17965029640930/salesdashboard?publish=yes)**
 
-![Sales Dashboard]([sales-dashboard.png](https://github.com/DiyaZahra/Tableau-sales-dashboard/blob/main/sales_dashboard.png))
+![Sales Dashboard]([sales-dashboard.png])
 
-![Customer Dashboard]([customer-dashboard.png](https://github.com/DiyaZahra/Tableau-sales-dashboard/blob/main/customer_dashboard.png))
+![Customer Dashboard]([customer-dashboard.png])
 
 ## Overview
 
