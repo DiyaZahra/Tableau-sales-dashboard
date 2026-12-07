@@ -2,7 +2,7 @@
 
 An interactive Tableau dashboard that compares current year (CY) with previous year (PY) performance across sales, profit, quantity, orders and customers.
 
-**[View the Live Dashboard on Tableau Public]([YOUR-TABLEAU-PUBLIC-LINK](https://public.tableau.com/app/profile/diya.zahra1071/viz/Book1_17965029640930/salesdashboard?publish=yes))**
+**[View the Live Dashboard on Tableau Public]((https://public.tableau.com/app/profile/diya.zahra1071/viz/Book1_17965029640930/salesdashboard?publish=yes))**
 
 ![Sales Dashboard]([sales-dashboard.png](https://github.com/DiyaZahra/Tableau-sales-dashboard/blob/main/sales_dashboard.png))
 ![Customer Dashboard]([customer-dashboard.png](https://github.com/DiyaZahra/Tableau-sales-dashboard/blob/main/customer_dashboard.png))
