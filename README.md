@@ -4,8 +4,8 @@ An interactive Tableau dashboard that compares current year (CY) with previous y
 
 **[View the Live Dashboard on Tableau Public]([YOUR-TABLEAU-PUBLIC-LINK](https://public.tableau.com/app/profile/diya.zahra1071/viz/Book1_17965029640930/salesdashboard?publish=yes))**
 
-![Sales Dashboard](sales-dashboard.png)
-![Customer Dashboard](customer-dashboard.png)
+![Sales Dashboard]([sales-dashboard.png](https://github.com/DiyaZahra/Tableau-sales-dashboard/blob/main/sales_dashboard.png))
+![Customer Dashboard]([customer-dashboard.png](https://github.com/DiyaZahra/Tableau-sales-dashboard/blob/main/customer_dashboard.png))
 
 ## Overview
 
@@ -71,6 +71,6 @@ Customers, Products and Location connect to Orders (Customer ID, Product ID, Pos
 ## Author
 
 **Diya Zahra**
-BS Software Engineering student | Aspiring AI/ML Engineer
-GitHub: [YOUR-GITHUB-USERNAME](https://github.com/YOUR-GITHUB-USERNAME)
-Tableau Public: [Profile](YOUR-TABLEAU-PROFILE-LINK)
+BS Software Engineering student | AI/ML Engineer
+GitHub: [Diya Zahra](https://github.com/DiyaZahra)
+
